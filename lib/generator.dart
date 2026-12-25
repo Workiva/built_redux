@@ -69,7 +69,7 @@ Action _fieldElementToAction(ClassElement element, FieldElement field) =>
     );
 
 // hack to return the generics for the action
-// this is used so action whose payloads are of generated types
+// this is used so actions whose payloads are of generated types
 // will not result in dynamic
 String _fieldType(ClassElement element, FieldElement field) {
   if (!field.isOriginDeclaration) {

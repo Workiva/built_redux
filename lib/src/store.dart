@@ -52,12 +52,12 @@ class Store<
       _state = state;
     };
 
-    // if middleware is give build the chain
+    // if middleware is given, build the chain
     if (middleware.isNotEmpty) {
       // Scope each function with the store's api
       Iterable<NextActionHandler> chain = middleware.map((m) => m(api));
 
-      // combine each middeware
+      // combine each middleware
       NextActionHandler combinedMiddleware = chain.reduce(
         (composed, middleware) =>
             (handler) => composed(middleware(handler)),
