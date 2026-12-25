@@ -146,7 +146,7 @@ class NestedMiddlewareBuilder<
   }
 }
 
-/// [MiddlewareHandler] is a function that handles an action in a middleware. Its is only for
+/// [MiddlewareHandler] is a function that handles an action in a middleware. It is only for
 /// use with [MiddlewareBuilder]. If you are not using [MiddlewareBuilder] middleware must be
 /// declared as a [Middleware] function.
 typedef MiddlewareHandler<

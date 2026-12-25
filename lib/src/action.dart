@@ -1,5 +1,5 @@
 /// [Action] is the object passed to your reducer to signify the state change that needs to take place.
-/// Action [name]s should always be unique. Uniqeness is guarenteed when using ReduxActions.
+/// Action [name]s should always be unique. Uniqueness is guaranteed when using ReduxActions.
 class Action<Payload> {
   /// A unique action name.
   final String name;
@@ -46,7 +46,7 @@ class ActionDispatcher<P> {
 /// When using [ReduxActions] the developer does not have to instantiate their [ActionDispatcher]s,
 /// they only need to define them.
 ///
-/// The generator will generate a class with all of the boilerplate need to instantiate the
+/// The generator will generate a class with all of the boilerplate needed to instantiate the
 /// [ActionDispatcher]s and sync them with the redux action dispatcher.
 ///
 /// The generator will also generate another class, [ActionNames], that contains

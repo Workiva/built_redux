@@ -28,7 +28,7 @@ typedef StoreChangeHandler<
 /// [StoreChangeHandlerBuilder] allows you to listen to the [Store] and perform handlers for a given
 /// set of actions with many different payload types, while maintaining type safety.
 /// Each [StoreChangeHandler] added with add<T> must take a [StoreChange] with prev and next of type
-/// <State, StateBuilder> an Action of typ Action<T>,
+/// <State, StateBuilder> and an Action of type Action<T>.
 class StoreChangeHandlerBuilder<
   State extends Built<State, StateBuilder>,
   StateBuilder extends Builder<State, StateBuilder>,
